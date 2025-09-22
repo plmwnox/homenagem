@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homenagem a Roberto Gómez Bolaños</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://img.freepik.com/vetores-gratis/colorido-fundo-de-padrao-de-ponto-de-meio-tom-abstrato-ilustracao-vetorial-de-circulos-em-tamanhos-variados_1164-1422.jpg?semt=ais_hybrid&w=740');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            background-image: url('images.png');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 90px;
+            margin: 0;
+        }
+
+        header h3{
+            font-size:28px;
+            text-align: center;
+        }
+
+        p{
+            font-size: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .bio-img {
+            float: right;
+            margin-left: 20px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .personagem-img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 100%;
+            border: 3px solid #3498db;
+            margin-bottom: 10px;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>O Legado de Chespirito</h1>
+        <h3>Uma homenagem a Roberto Gómez Bolaños</h3>
+    </header>
+
+    <div class="container">
+
+        <!-- Seção de Biografia -->
+        <div class="card">
+            <h2>Biografia</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWjus7c5rBK7RjEx0zutVnLbhaWyJ_m02ODg&s" alt="Foto de Roberto Gómez Bolaños" class="bio-img w-40 h-auto">
+            <p>
+                Roberto Mario Gómez y Bolaños, mais conhecido como **Roberto Gómez Bolaños** ou **Chespirito** (Cidade do México, 21 de fevereiro de 1929 – Cancún, 28 de novembro de 2014), foi um ator, comediante, músico, diretor, produtor, escritor, roteirista e filantropo mexicano.
+            </p>
+            <p>
+                Ganhou notoriedade internacional por ter sido o criador e protagonista das séries televisivas **El Chavo del Ocho** ("Chaves") e **El Chapulín Colorado** ("Chapolin").
+            </p>
+            <p class="clear">
+                Faleceu em 28 de novembro de 2014, aos 85 anos, vítima de uma parada cardíaca, na cidade de Cancún, onde residia.
+            </p>
+        </div>
+
+        <!-- Seção sobre Chaves -->
+        <div class="card">
+            <h2>Chaves</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-4">
+                <img src="https://t2.tudocdn.net/669619?w=824&h=494" alt="Personagem Chaves" class="personagem-img">
+                <div>
+                    <p>
+                        **El Chavo del Ocho** (Chaves) é um seriado de comédia que nos apresentou a um menino órfão que vive em um barril e seus amigos da vila.
+                        Com um humor inocente e histórias que misturam alegria e melancolia, Chaves se tornou um fenômeno cultural em toda a América Latina.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção sobre Chapolin -->
+        <div class="card">
+            <h2>Chapolin Colorado</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-4">
+                <img src="https://www.blogdehollywood.com.br/wp-content/uploads/2025/07/chapolin-colorado.jpeg" alt="Personagem Chapolin Colorado" class="personagem-img">
+                <div>
+                    <p>
+                        "El Chapulín Colorado" (Chapolin) é uma sátira de super-herói, com um traje vermelho, anteninhas de vinil e um martelo biônico.
+                        Conhecido por sua famosa frase "Não contavam com a minha astúcia!", o Chapolin nos ensinou que mesmo os heróis podem ser desajeitados e imperfeitos.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção de Galeria -->
+        <div class="card">
+            <h2>Elenco Principal de Chaves</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL_-or62iUu8cNo3qbF_k-sYj3nDuJLtOE_w&s" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLa8wAh7NGIbNW8j4VmK2lA9vRO1CLwl21aA&s" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHnOQjc1I6LJttPxpf4S-UdQZJxdWoYCGSWg&s" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://ogimg.infoglobo.com.br/cultura/13726775-6e6-897/FT1086A/760/girafales.jpg" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuL1mXoeIOidkt_ougLNcBtKRmknIh4x7NaA&s" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw2iceeZVMHVNuxeMYADNCEtVi8iksHS3GDg&s" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://pbs.twimg.com/profile_images/1106746861/images_400x400.jpg" alt="Elenco de Chaves" class="gallery-img w-full">
+                <img src="https://static1.purepeople.com.br/articles/6/19/97/6/@/184182-senhor-barriga-580x0-2.jpg" alt="Elenco de Chaves" class="gallery-img w-full">
+            </div>
+        </div>
+        
+        <!-- Seção de Vídeo Adicionada -->
+        <div class="card">
+            <h2>Episódio Aleatório (Guerra e Guerra)</h2>
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe 
+                    class="w-full h-96 rounded-lg" 
+                    src="https://www.youtube.com/embed/BkByEp0KyyI" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Homenagem a Roberto Gómez Bolaños. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
